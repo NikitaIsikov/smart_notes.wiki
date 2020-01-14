@@ -1,4 +1,4 @@
-Welcome to the smart_notes wiki!
+# Добро пожаловать в вики SmartNotes!
 Тестировал приложение на 2-х pc с использованием XAMPP. С OpenServer возможны баги.
 
 1. Установить БД smart_notes.sql.
